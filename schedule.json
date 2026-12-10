@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10 08:41 VN",
+  "updated": "2026-12-10 16:44 VN",
   "days": {
     "20261210": {
       "date": "Thursday, 10/12",
@@ -78,27 +78,27 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Magenta Hellas Sport 4 HD",
-                "Disney+ Sverige",
-                "Megogo Futbol 9",
                 "ViX",
-                "Sky Sport 1 Deutsch HD",
-                "Sky Sport 2 Deutsch HD",
-                "Ring Bulgaria HD",
-                "Sky Sport 5 Austria HD",
-                "Paramount+",
-                "Q Sport Football HD",
-                "HBO Max",
                 "RTL+ Deutschland",
+                "Ring Bulgaria HD",
+                "beIN Sports MENA 6 HD",
+                "Arena Sport 1 Srbija HD",
                 "Disney+ Danmark",
                 "M+ Liga de Campeones 12",
-                "ViaPlay Norge HD",
-                "Arena Sport 5 Hrvatska HD",
+                "Paramount+",
                 "ViaPlay Suomi HD",
                 "DAZN Canada",
-                "Arena Sport 1 Srbija HD",
                 "TSN Malta 8 HD",
-                "beIN Sports MENA 6 HD"
+                "HBO Max",
+                "Megogo Futbol 9",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "Q Sport Football HD",
+                "Magenta Hellas Sport 4 HD",
+                "Sky Sport 1 Deutsch HD",
+                "Sky Sport 2 Deutsch HD",
+                "Sky Sport 5 Austria HD",
+                "Arena Sport 5 Hrvatska HD"
               ]
             }
           ],
@@ -177,17 +177,17 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "beIN Sports MENA 8 HD",
-                "HBO Max",
-                "Disney+ Sverige",
-                "ViaPlay Norge HD",
-                "DAZN 1 Portugal HD",
+                "ViX",
                 "Disney+ Danmark",
+                "beIN Sports MENA 8 HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "Paramount+",
                 "V Sport 1 Norge HD",
+                "DAZN 1 Portugal HD",
                 "ViaPlay Suomi HD",
                 "DAZN Canada",
-                "ViX",
-                "Paramount+"
+                "HBO Max"
               ]
             }
           ],
@@ -202,23 +202,23 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "ViaPlay Norge HD",
-                "HBO Max",
-                "Disney+ Sverige",
-                "Megogo Futbol 4",
-                "SuperSport 3 Albania HD",
+                "ViX",
                 "Disney+ Danmark",
-                "Ictimai TV HD",
-                "Sport 1 Czechia HD",
-                "beIN Sports MENA 1 HD",
-                "SuperSport Football Plus HD",
+                "SuperSport 3 Albania HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
                 "Arena Sport 9 Hrvatska HD",
-                "ViaPlay Suomi HD",
-                "DAZN Canada",
+                "Paramount+",
+                "Megogo Futbol 4",
+                "SuperSport Football Plus HD",
+                "Ictimai TV HD",
                 "Arena Sport 6 Srbija HD",
                 "TRT 1 Türkiye HD",
-                "ViX",
-                "Paramount+"
+                "Sport 1 Czechia HD",
+                "ViaPlay Suomi HD",
+                "DAZN Canada",
+                "beIN Sports MENA 1 HD",
+                "HBO Max"
               ]
             }
           ],
@@ -340,20 +340,34 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Magenta Hellas Sport 6 HD",
-                "Premier Sports 1 Ireland HD",
-                "HBO Max",
-                "Disney+ Sverige",
-                "ViaPlay Norge HD",
-                "Sky Sport 8 Austria HD",
-                "TSN Malta 4 HD",
                 "M+ Liga de Campeones 8",
+                "Disney+ Danmark",
+                "Premier Sports 1 Ireland HD",
+                "TNT Sports 3 HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "Magenta Hellas Sport 6 HD",
+                "Sky Sport 8 Austria HD",
+                "SuperSport Football HD",
                 "TNT Sports 4 HD",
                 "ViaPlay Suomi HD",
-                "SuperSport Football HD",
+                "TSN Malta 4 HD",
                 "beIN Sports MENA 9 HD",
-                "Disney+ Danmark",
-                "TNT Sports 3 HD"
+                "HBO Max"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "beIN Sports HD 9",
+                "SuperSport Football",
+                "Paramount+",
+                "Premier Sports 1 Ireland",
+                "Prima Sport 3 Romania",
+                "Canal+ Live 6 France",
+                "MagentaSport 6 Greece",
+                "Movistar Liga de Campeones 8",
+                "TNT Sports 4 UK"
               ]
             }
           ],
@@ -384,76 +398,90 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
+                "Disney+ Danmark",
                 "TNT Sports 9",
-                "Polsat Sport Premium 2 HD",
-                "Arena Sport 7 Srbija HD",
-                "Disney+ Sverige",
-                "HBO Max",
-                "M+ Liga de Campeones 6",
+                "beIN Sports MENA 4 HD",
                 "ViaPlay Norge HD",
+                "Disney+ Sverige",
                 "Arena Sport 2 Hrvatska HD",
-                "ViaPlay Suomi HD",
+                "Arena Sport 7 Srbija HD",
+                "M+ Liga de Campeones 6",
                 "Premier Sports 5 Mongolia HD",
-                "Disney+ Danmark",
                 "SportKlub 1 Slovenija HD",
-                "beIN Sports MENA 4 HD"
-              ]
-            }
-          ],
-          "source": "livesportsontv"
-        },
-        {
-          "league": "UEFA Europa League",
-          "match": "Marseille vs Celta Vigo",
-          "kick_utc": 1796921100,
-          "time": "10/12 11:45 PM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "TNT Sports 7",
-                "HBO Max"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
-        {
-          "league": "UEFA Europa League",
-          "match": "Marseille vs Celta Vigo",
-          "kick_utc": 1796924700,
-          "time": "11/12 12:45 AM",
-          "tv_channels": [
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "Disney+ Sverige",
-                "QazSport HD",
-                "LaLiga TV Bar HD",
-                "Sky Sport 4 Austria HD",
-                "Polsat Sport Extra 2 HD",
-                "TSN Malta 3 HD",
-                "Arena Premium 5 Srbija HD",
-                "Fast Sports 2 Armenia",
-                "TNT Sports 7",
-                "Sky Sport 3 Deutsch HD",
-                "HBO Max",
-                "DAZN 2 Portugal HD",
-                "Sport 2 Czechia HD",
-                "Sky Sport 256 Italia HD",
-                "SuperSport LaLiga HD",
-                "Disney+ Danmark",
-                "M+ Liga de Campeones HD",
-                "Sport 2 Hungary HD",
-                "ViaPlay Norge HD",
-                "Sky Sport MIX Italia HD",
-                "Magenta Hellas Sport 7 HD",
-                "Arena Sport 3 Hrvatska HD",
-                "Megogo Futbol 1",
                 "ViaPlay Suomi HD",
-                "Premier Sports 2 Mongolia HD",
+                "Polsat Sport Premium 2 HD",
+                "HBO Max"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Canal+ Live 3 France",
+                "Canal+ Sport France",
+                "Movistar Liga de Campeones 6",
+                "Polsat Sport Premium 2 Poland",
+                "Paramount+",
+                "Arena Sport 7 Serbia",
+                "Arena Sport 2 Croatia",
+                "TNT Sports 9 UK",
+                "beIN Sports HD 4"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Marseille vs Celta Vigo",
+          "kick_utc": 1796921100,
+          "time": "10/12 11:45 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "TNT Sports 7",
+                "HBO Max"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Marseille vs Celta Vigo",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Fast Sports 2 Armenia",
+                "Movistar Plus+ HD",
+                "QazSport HD",
+                "TSN Malta 3 HD",
+                "Disney+ Danmark",
+                "Sport 2 Czechia HD",
+                "Polsat Sport Extra 2 HD",
+                "SuperSport LaLiga HD",
+                "ViaPlay Suomi HD",
+                "Sky Sport 4 Austria HD",
                 "SuperSport MáXimo 3A HD",
-                "Movistar Plus+ HD"
+                "HBO Max",
+                "TNT Sports 7",
+                "Arena Sport 3 Hrvatska HD",
+                "M+ Liga de Campeones HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "DAZN 2 Portugal HD",
+                "Magenta Hellas Sport 7 HD",
+                "Premier Sports 2 Mongolia HD",
+                "Sky Sport 3 Deutsch HD",
+                "Sky Sport MIX Italia HD",
+                "Sky Sport 256 Italia HD",
+                "Arena Premium 5 Srbija HD",
+                "Megogo Futbol 1",
+                "LaLiga TV Bar HD",
+                "Sport 2 Hungary HD"
               ]
             }
           ],
@@ -483,17 +511,27 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "ViaPlay Norge HD",
-                "HBO Max",
-                "Disney+ Sverige",
-                "beIN Sports MENA Xtra 1 HD",
+                "Disney+ Danmark",
                 "Polsat Sport Extra 3 HD",
                 "Polsat Sport Extra 4 HD",
-                "ViaPlay Suomi HD",
-                "Setanta Sports 3 Georgia HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "M+ Liga de Campeones 5",
                 "Ziggo Sport 2",
-                "Disney+ Danmark",
-                "M+ Liga de Campeones 5"
+                "Setanta Sports 3 Georgia HD",
+                "beIN Sports MENA Xtra 1 HD",
+                "ViaPlay Suomi HD",
+                "HBO Max"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Canal+ Live 7 France",
+                "Paramount+",
+                "Polsat Sport Extra 4 Poland",
+                "Ziggo Sport 2 NL",
+                "Movistar Liga de Campeones 5"
               ]
             }
           ],
@@ -508,8 +546,8 @@
             {
               "country": "Wheresthematch",
               "channels": [
-                "HBO Max",
-                "TNT Sports 8"
+                "TNT Sports 8",
+                "HBO Max"
               ]
             }
           ],
@@ -524,31 +562,47 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Disney+ Sverige",
-                "Khabar TV HD",
-                "Sky Sport 3 Austria HD",
-                "ViaPlay 1 Urheilu HD",
-                "VRT Canvas Belgium HD",
-                "Arena Premium 4 Srbija HD",
-                "beIN Sports MENA Xtra 2 HD",
-                "ART Motion Sport 2 HD",
-                "Premier Sports 4 Mongolia HD",
-                "DAZN 4 Portugal HD",
-                "Sky Sport 1 Deutsch HD",
-                "Ziggo Sport 5",
-                "Megogo Futbol 6",
-                "Arena Sport 8 Hrvatska HD",
-                "HBO Max",
-                "TNT Sports 8",
-                "Polsat Sport Extra 3 HD",
-                "CBC Sport HD",
                 "RTL+ Deutschland",
-                "M+ Liga de Campeones 4",
-                "Disney+ Danmark",
+                "Premier Sports 4 Mongolia HD",
+                "beIN Sports MENA Xtra 2 HD",
                 "TSN Malta 5 HD",
+                "Megogo Futbol 6",
+                "Disney+ Danmark",
+                "Ziggo Sport 5",
+                "VRT Canvas Belgium HD",
+                "ViaPlay 1 Urheilu HD",
+                "ViaPlay Suomi HD",
+                "TNT Sports 8",
+                "HBO Max",
                 "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "Arena Sport 8 Hrvatska HD",
+                "Sky Sport 3 Austria HD",
+                "Khabar TV HD",
+                "M+ Liga de Campeones 4",
+                "Polsat Sport Extra 3 HD",
+                "ART Motion Sport 2 HD",
                 "RTBF Tipik Belgique",
-                "ViaPlay Suomi HD"
+                "Sky Sport 1 Deutsch HD",
+                "CBC Sport HD",
+                "Arena Premium 4 Srbija HD",
+                "DAZN 4 Portugal HD"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Arena 4 Premium Serbia",
+                "Polsat Sport Extra 3 Poland",
+                "TNT Sports 8 UK",
+                "Sky Sport Top Event DE",
+                "Paramount+",
+                "Canal+ Live 5 France",
+                "CBC Sport Azerbaijan",
+                "Ziggo Sport 5 NL",
+                "Tipik Belgium",
+                "Movistar Liga de Campeones 4",
+                "DAZN Eleven 4 Portugal"
               ]
             }
           ],
@@ -784,18 +838,18 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "ViaPlay Norge HD",
-                "HBO Max",
-                "Disney+ Sverige",
+                "ViX",
                 "Disney+ Danmark",
-                "SportKlub 2 Slovenija",
                 "Arena Sport 7 Hrvatska HD",
+                "TNT Sports 3 HD",
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "TSN Malta 8 HD",
+                "Paramount+",
+                "SportKlub 2 Slovenija",
                 "ViaPlay Suomi HD",
                 "Arena Sport 1 Srbija HD",
-                "TSN Malta 8 HD",
-                "ViX",
-                "Paramount+",
-                "TNT Sports 3 HD"
+                "HBO Max"
               ]
             }
           ],
@@ -858,14 +912,14 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "ViaPlay Norge HD",
-                "HBO Max",
-                "Disney+ Sverige",
-                "ViX",
                 "Magenta Hellas Sport 9 HD",
-                "ViaPlay Suomi HD",
+                "ViX",
                 "Disney+ Danmark",
-                "Paramount+"
+                "ViaPlay Norge HD",
+                "Disney+ Sverige",
+                "Paramount+",
+                "ViaPlay Suomi HD",
+                "HBO Max"
               ]
             }
           ],
@@ -880,8 +934,8 @@
             {
               "country": "Wheresthematch",
               "channels": [
-                "HBO Max",
-                "TNT Sports 8"
+                "TNT Sports 8",
+                "HBO Max"
               ]
             }
           ],
@@ -896,20 +950,32 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
+                "Disney+ Danmark",
+                "DAZN Portugal",
+                "SuperSport LaLiga HD",
+                "Megogo Futbol 9",
+                "beIN Sports MENA 6 HD",
+                "M+ Liga de Campeones HD",
                 "ViaPlay Norge HD",
                 "Disney+ Sverige",
+                "Premier Sports 5 Mongolia HD",
                 "DAZN 1 Portugal HD",
                 "LaLiga TV Bar HD",
-                "TSN Malta 4 HD",
-                "Megogo Futbol 9",
-                "SuperSport LaLiga HD",
                 "ViaPlay Suomi HD",
-                "SuperSport MáXimo 3A HD",
-                "Premier Sports 5 Mongolia HD",
-                "DAZN Portugal",
-                "beIN Sports MENA 6 HD",
-                "Disney+ Danmark",
-                "M+ Liga de Campeones HD"
+                "TSN Malta 4 HD",
+                "SuperSport MáXimo 3A HD"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "beIN Sports HD 6",
+                "TNT Sports 8 UK",
+                "Paramount+",
+                "SuperSport Laliga",
+                "Movistar Liga de Campeones",
+                "DAZN Eleven 1 Portugal",
+                "Canal+ Live 13 France"
               ]
             }
           ],
@@ -939,15 +1005,15 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
+                "Disney+ Danmark",
                 "beIN Sports MENA 8 HD",
                 "ViaPlay Norge HD",
                 "Disney+ Sverige",
-                "M+ Liga de Campeones 6",
                 "Sky Sport 2 Austria HD",
-                "Q Sport Football HD",
+                "M+ Liga de Campeones 6",
+                "Polsat Sport Extra 2 HD",
                 "ViaPlay Suomi HD",
-                "Disney+ Danmark",
-                "Polsat Sport Extra 2 HD"
+                "Q Sport Football HD"
               ]
             }
           ],
@@ -1050,24 +1116,24 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "beIN Sports MENA Xtra 2 HD",
-                "beIN Sports MENA Xtra 2 HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
-                "bTV Action HD",
                 "Disney+ Danmark",
-                "Disney+ Sverige",
-                "HBO Max",
-                "M+ Liga de Campeones 7",
-                "V Sport 1 Norge HD",
-                "V Sport 1 Norge HD",
                 "ViaPlay Norge HD",
-                "ViaPlay Suomi HD"
+                "Disney+ Sverige",
+                "beIN Sports MENA Xtra 2 HD",
+                "V Sport 1 Norge HD",
+                "bTV Action HD",
+                "ViaPlay Suomi HD",
+                "M+ Liga de Campeones 7",
+                "HBO Max"
+              ]
+            },
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Canal+ Live 14 France",
+                "bTV Action",
+                "Movistar Liga de Campeones 7",
+                "Paramount+"
               ]
             }
           ],
@@ -1191,46 +1257,46 @@
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "Setanta Sports 2 Georgia HD",
-                "Disney+ Sverige",
-                "QazSport HD",
-                "Sport 24 Extra HD",
-                "Sky Sport 3 Austria HD",
-                "Sky Sport 255 Italia HD",
-                "Arena Sport 1x2 Srbija",
-                "RTL Deutschland HD",
-                "Sky Sport Calcio HD",
-                "RTL Schweiz HD",
-                "ART Motion Sport 1 HD",
-                "Sky Sport 1 Deutsch HD",
-                "TSN Malta 3 HD",
-                "Fast Sports 2 Armenia",
-                "MAX Sport 2 Bulgaria HD",
-                "RTL Österreich HD",
-                "TNT Sports 6",
-                "Ziggo Sport 5",
-                "Megogo Futbol 6",
-                "SuperSport PSL HD",
-                "HBO Max",
-                "Sport 2 Czechia HD",
-                "SuperSport 3 Albania HD",
-                "Polsat Sport Extra 3 HD",
-                "Arena M1 Premium MKD HD",
-                "CBC Sport HD",
-                "Polsat Sport Extra 4 HD",
-                "DAZN 3 Portugal HD",
                 "RTL+ Deutschland",
-                "Arena Sport 6 Hrvatska HD",
-                "M+ Liga de Campeones 4",
-                "Disney+ Danmark",
-                "Premier Sports 3 Mongolia HD",
-                "ViaPlay Norge HD",
-                "Magenta Hellas Sport 7 HD",
+                "Fast Sports 2 Armenia",
+                "TNT Sports 6",
                 "Megogo Sport Ukraine HD",
+                "QazSport HD",
+                "Arena M1 Premium MKD HD",
+                "Megogo Futbol 6",
+                "Setanta Sports 2 Georgia HD",
+                "TSN Malta 3 HD",
+                "Disney+ Danmark",
+                "Polsat Sport Extra 4 HD",
+                "RTL Deutschland HD",
+                "ART Motion Sport 1 HD",
+                "Premier Sports 3 Mongolia HD",
+                "Ziggo Sport 5",
+                "Sport 2 Czechia HD",
+                "Sport 24 Extra HD",
+                "DAZN 3 Portugal HD",
+                "Arena Premium 1 Srbija HD",
                 "ViaPlay Suomi HD",
                 "TV8 Italia HD",
-                "TRT 1 Türkiye HD",
-                "Arena Premium 1 Srbija HD"
+                "HBO Max",
+                "SuperSport 3 Albania HD",
+                "RTL Österreich HD",
+                "ViaPlay Norge HD",
+                "Sky Sport Calcio HD",
+                "Disney+ Sverige",
+                "Sky Sport 3 Austria HD",
+                "RTL Schweiz HD",
+                "Magenta Hellas Sport 7 HD",
+                "SuperSport PSL HD",
+                "Arena Sport 6 Hrvatska HD",
+                "M+ Liga de Campeones 4",
+                "Polsat Sport Extra 3 HD",
+                "Sky Sport 255 Italia HD",
+                "Sky Sport 1 Deutsch HD",
+                "Arena Sport 1x2 Srbija",
+                "CBC Sport HD",
+                "MAX Sport 2 Bulgaria HD",
+                "TRT 1 Türkiye HD"
               ]
             }
           ],
@@ -1432,6 +1498,40 @@
         },
         {
           "league": "UEFA Europa League",
+          "match": "Hapoel Be'er Sheva  vs Juventus",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Arena Sport 4 Serbia",
+                "Sport 1 Israel",
+                "MagentaSport 8 Greece",
+                "Arena Sport 4 Croatia",
+                "DAZN Eleven 3 Portugal",
+                "Canal+ Live 4 France",
+                "Sky Sport 253 IT",
+                "Sky Sport Uno IT",
+                "Digi Sport 2 Romania",
+                "Paramount+",
+                "beIN Sports 3 Malaysia",
+                "Ziggo Sport 3 NL",
+                "MAX Sport 4 Bulgaria",
+                "beIN Sports English 2",
+                "Polsat Sport Extra 1 Poland",
+                "ESPN Argentina",
+                "Prima Sport 4 Romania",
+                "TNT Sports 6 UK",
+                "Movistar Liga de Campeones 9",
+                "SONY TEN 2"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
           "match": "Jagiellonia Bialystok vs Crystal Palace",
           "kick_utc": 1796921100,
           "time": "10/12 11:45 PM",
@@ -1479,6 +1579,45 @@
         },
         {
           "league": "UEFA Europa League",
+          "match": "Milan  vs Sunderland 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ring BG",
+                "Arena 4 Premium Serbia",
+                "Polsat Sport Premium 2 Poland",
+                "JOJ Sport SK",
+                "beIN Sports English",
+                "Movistar Liga de Campeones 2",
+                "beIN Sports HD 1",
+                "Sky Sport Uno IT",
+                "Arena Sport 3 Croatia",
+                "Paramount+",
+                "Canal+ Live 3 France",
+                "TNT Sports 2 UK",
+                "Cytavision Sports 6 Cyprus",
+                "Digi Sport 1 Romania",
+                "ESPN Argentina",
+                "TUDN USA",
+                "Prima Sport 1 Romania",
+                "Premier Sports 1 Ireland",
+                "beIN Sports Malaysia",
+                "Sky Sport 252 IT",
+                "SuperSport Premier League",
+                "Sport 3 Israel",
+                "DAZN Eleven 2 Portugal",
+                "UniMás",
+                "MagentaSport 6 Greece"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
           "match": "Benfica vs OFI",
           "kick_utc": 1796929200,
           "time": "11/12 02:00 AM",
@@ -1492,6 +1631,33 @@
             }
           ],
           "source": "wheresthematch"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Benfica  vs OFI",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Ziggo Sport 6 NL",
+                "Polsat Sport Extra 1 Poland",
+                "ESPN2 Argentina",
+                "SuperSport Football",
+                "Paramount+",
+                "Canal+ Live 5 France",
+                "Sky Sport 257 IT",
+                "Arena Sport 3 Serbia",
+                "TNT Sports 9 UK",
+                "Cytavision Sports 4 Cyprus",
+                "MagentaSport 5 Greece",
+                "Movistar Liga de Campeones 8",
+                "Sport TV5 Portugal"
+              ]
+            }
+          ],
+          "source": "daddylive"
         },
         {
           "league": "UEFA Europa League",
@@ -1556,6 +1722,290 @@
           "source": "wheresthematch"
         },
         {
+          "league": "UEFA Europa League",
+          "match": "Simulcast",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Sky Sport Austria 1",
+                "Sky Sport 251 IT",
+                "Movistar Liga de Campeones 3",
+                "MagentaSport 1 Greece",
+                "Canal+ Sport360",
+                "Paramount+",
+                "Sport 4 Israel",
+                "Ziggo Sport 4 NL"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Simulcast",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Sky Sport Austria 1",
+                "Sky Sport 251 IT",
+                "Movistar Liga de Campeones 3",
+                "MagentaSport 1 Greece",
+                "Canal+ Sport360",
+                "Sky Sport Arena Italy",
+                "Paramount+",
+                "Sport 4 Israel",
+                "Ziggo Sport 4 NL"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Celje  vs Olympiakos Piraeus",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "ŠTV 1 Slovenia",
+                "Movistar Liga de Campeones 10",
+                "Cytavision Sports 3 Cyprus",
+                "Arena Sport 5 Serbia",
+                "MagentaSport 3 Greece"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Olympique Marseille  vs Celta de Vigo",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "CBS Sports Network",
+                "TNT Sports 7 UK",
+                "Canal+ Foot France",
+                "Canal+ Live 2 France",
+                "Movistar Liga de Campeones",
+                "Movistar Plus+",
+                "beIN Sports 2 Malaysia",
+                "Polsat Sport Extra 2 Poland",
+                "Sky Sport 256 IT",
+                "MagentaSport 7 Greece",
+                "DAZN Eleven 2 Portugal",
+                "Qazsport",
+                "Cytavision Sports 7 Cyprus",
+                "Arena Sport 3 Croatia",
+                "Arena 5 Premium Serbia",
+                "Sport 2 CZ",
+                "Digi Sport 3 Romania",
+                "Prima Sport 2 Romania",
+                "TUDN USA",
+                "ESPN3 Argentina",
+                "bTV Action",
+                "SuperSport Laliga",
+                "beIN Sports HD 2",
+                "Sport 3 Israel"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Jagiellonia Białystok  vs Crystal Palace 🏴󠁧󠁢󠁥󠁮󠁧󠁿",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "TNT Sports 1 UK",
+                "beIN Sports Malaysia",
+                "Polsat Sport 1 Poland",
+                "Polsat Sport Premium 1 Poland",
+                "Premier Sports 2 Ireland",
+                "Canal+ Live 8 France",
+                "Sky Sport Calcio IT",
+                "Sky Sport 255 IT",
+                "SONY TEN 1",
+                "MagentaSport 9 Greece",
+                "Cytavision Sports 6 Cyprus",
+                "Movistar Liga de Campeones 7",
+                "ESPN2 Argentina",
+                "SuperSport Premier League",
+                "bTV Action",
+                "beIN Sports HD 3",
+                "beIN Sports English",
+                "Sport 2 Israel"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Ararat-Armenia 🇲 vs NEC",
+          "kick_utc": 1796924700,
+          "time": "11/12 12:45 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "Canal+ Live 13 France",
+                "Ziggo Sport NL"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Bayer Leverkusen  vs Beşiktaş",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "TNT Sports 6 UK",
+                "TRT 1 Turkey",
+                "RTL DE",
+                "TV8 IT",
+                "Sky Sport 255 IT",
+                "Sky Sport Calcio IT",
+                "CBC Sport Azerbaijan",
+                "Arena Sport 1x2 Serbia",
+                "Qazsport",
+                "Canal+ Live 4 France",
+                "Polsat Sport Extra 4 Poland",
+                "MagentaSport 7 Greece",
+                "Ziggo Sport 5 NL",
+                "DAZN Eleven 3 Portugal",
+                "Movistar Liga de Campeones 4",
+                "Arena 1 Premium Serbia",
+                "Sport 2 CZ",
+                "MAX Sport 2 Bulgaria",
+                "Prima Sport 2 Romania",
+                "SuperSport PSL",
+                "beIN Sports HD 2"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "AFC Bournemouth 🏴󠁧󠁢󠁥󠁮󠁧󠁿 vs Viktoria Plzeň 🇨🇿",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "TNT Sports 1 UK",
+                "beIN Sports 2 Malaysia",
+                "Premier Sports 2 Ireland",
+                "Sky Sport 256 IT",
+                "Canal+ Live 7 France",
+                "Movistar Liga de Campeones 9",
+                "Sport 1 CZ",
+                "Cytavision Sports 7 Cyprus",
+                "MagentaSport 3 Greece",
+                "Polsat Sport Extra 3 Poland",
+                "Arena Sport 4 Serbia",
+                "beIN Sports HD 4"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Lech Poznań  vs Ferencváros 🇭🇺",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "Polsat Sport 1 Poland",
+                "Polsat Sport Premium 1 Poland",
+                "Canal+ Live 12 France",
+                "M4 Sports Hungary",
+                "Prima Sport 4 Romania"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Olympique Lyonnais  vs Union Saint-Gilloise",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "TNT Sports 7 UK",
+                "CBS Sports Network",
+                "Canal+ France",
+                "Sky Sport 258 IT",
+                "Tipik Belgium",
+                "Movistar Liga de Campeones 5",
+                "ESPN3 Argentina",
+                "MagentaSport 4 Greece",
+                "Arena Sport 5 Serbia",
+                "Digi Sport 3 Romania",
+                "Prima Sport 3 Romania",
+                "beIN Sports HD 5"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "UEFA Europa League",
+          "match": "Salzburg  vs Sparta Praha 🇨🇿",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Paramount+",
+                "Canal+ Live 6 France",
+                "Nova SPORT 5 CZ",
+                "Movistar Liga de Campeones 6",
+                "Polsat Sport Extra 2 Poland",
+                "beIN Sports HD 8"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
           "league": "Tennis",
           "match": "Next Generation ATP Finals",
           "kick_utc": 1796904000,
@@ -1616,6 +2066,190 @@
             }
           ],
           "source": "livesportsontv"
+        },
+        {
+          "league": "Tennis",
+          "match": "",
+          "kick_utc": 1796907600,
+          "time": "10/12 08:00 PM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis Channel",
+                "TSN 1",
+                "Sky Sports+",
+                "Sky Sports Tennis UK",
+                "Sky Sports Tennis Germany",
+                "TVA Sports 2",
+                "TSN3 CA",
+                "RDS Info",
+                "TSN 4",
+                "TVA Sports",
+                "Sky Sport Tennis Italy",
+                "TV4 Tennis",
+                "Canal+ Sport 2 Czechia",
+                "Cytavision Sports 5 Cyprus",
+                "beIN Sports 3 France",
+                "beIN Sports 4 Max France",
+                "Movistar Deportes 2 Spain",
+                "Cytavision Sports 6 Cyprus",
+                "MAX Sport 1 Bulgaria",
+                "MAX Sport 2 Bulgaria",
+                "MAX Sport 3 Bulgaria",
+                "Arena Tennis",
+                "TyC Sports Argentina",
+                "Digi Sport 2 Romania",
+                "Ziggo Sport 5 NL",
+                "Ziggo Sport 4 NL",
+                "Ziggo Sport 1 NL",
+                "NovaSports Prime GR",
+                "Nova Sports Start Greece",
+                "Polsat Sport 1 Poland",
+                "Canal+ Sport 2 Poland",
+                "Polsat Sport 2 Poland",
+                "Polsat Sport Premium 2 Poland",
+                "Polsat Sport 3 Poland",
+                "ESPN2 Argentina",
+                "beIN SPORTS Australia 1",
+                "beIN SPORTS Australia 2",
+                "NovaSports 6 GR",
+                "beIN Sports MENA 7",
+                "beIN Sports MENA 9",
+                "ESPN2 Brazil",
+                "ESPN3 Brazil",
+                "Sportklub 5 Croatia",
+                "Sport 5 Plus Israel"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "",
+          "kick_utc": 1796923800,
+          "time": "11/12 12:30 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis Channel",
+                "TSN 1",
+                "Sky Sports+",
+                "Sky Sports Tennis UK",
+                "Sky Sports Tennis Germany",
+                "TVA Sports 2",
+                "TSN3 CA",
+                "RDS Info",
+                "TSN 4",
+                "TVA Sports",
+                "Sky Sport Tennis Italy",
+                "TV4 Tennis",
+                "Canal+ Sport 2 Czechia",
+                "Cytavision Sports 5 Cyprus",
+                "beIN Sports 3 France",
+                "beIN Sports 4 Max France",
+                "Movistar Deportes 2 Spain",
+                "Cytavision Sports 6 Cyprus",
+                "MAX Sport 1 Bulgaria",
+                "MAX Sport 2 Bulgaria",
+                "MAX Sport 3 Bulgaria",
+                "Arena Tennis",
+                "TyC Sports Argentina",
+                "Digi Sport 2 Romania",
+                "Ziggo Sport 5 NL",
+                "Ziggo Sport 4 NL",
+                "Ziggo Sport 1 NL",
+                "NovaSports Prime GR",
+                "Nova Sports Start Greece",
+                "Polsat Sport 1 Poland",
+                "Canal+ Sport 2 Poland",
+                "Polsat Sport 2 Poland",
+                "Polsat Sport Premium 2 Poland",
+                "Polsat Sport 3 Poland",
+                "ESPN2 Argentina",
+                "beIN SPORTS Australia 1",
+                "beIN SPORTS Australia 2",
+                "NovaSports 6 GR",
+                "beIN Sports MENA 7",
+                "beIN Sports MENA 9",
+                "ESPN2 Brazil",
+                "ESPN3 Brazil",
+                "Sport 5 Plus Israel",
+                "Sportklub 8 Croatia"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "🇯 Reo Sakamoto vs Basile P.",
+          "kick_utc": 1796907600,
+          "time": "10/12 08:00 PM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis HD Stream",
+                "Tennis Stream",
+                "Tennis Stream"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "Moise Kouame vs 🇨🇿 Jan Kumstat",
+          "kick_utc": 1796913000,
+          "time": "10/12 09:30 PM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis HD Stream",
+                "Tennis Stream",
+                "Tennis Stream"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "Federico Cina vs  Joel Schwaerzler",
+          "kick_utc": 1796927400,
+          "time": "11/12 01:30 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis HD Stream",
+                "Tennis Stream",
+                "Tennis Stream"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "Martin Landaluce vs Blanch Dar.",
+          "kick_utc": 1796932800,
+          "time": "11/12 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "Tennis HD Stream",
+                "Tennis Stream",
+                "Tennis Stream"
+              ]
+            }
+          ],
+          "source": "daddylive"
         },
         {
           "league": "Tennis",
@@ -1719,6 +2353,21 @@
               "channels": [
                 "TSN 2",
                 "TSN 2 Hd"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Tennis",
+          "match": "DP World Tour - Golfe - Afrasia Bank Mauritius Open - Dia 2",
+          "kick_utc": 1796977800,
+          "time": "11/12 03:30 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Sport Tv3 Hd Portugal"
               ]
             }
           ],
