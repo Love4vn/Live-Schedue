@@ -1,14 +1,458 @@
 {
-  "updated": "2026-12-11 11:36 VN",
+  "updated": "2026-12-12 11:27 VN",
   "days": {
-    "20261211": {
-      "date": "Friday, 11/12",
+    "20261212": {
+      "date": "Saturday, 12/12",
       "games": [
         {
+          "league": "Bundesliga",
+          "match": "Borussia Dortmund - FC Augsburg",
+          "kick_utc": 1797085800,
+          "time": "12/12 09:30 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Peacock ES",
+                "NBC Universo",
+                "Fandango",
+                "DAZN Canada"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Bundesliga",
+          "match": "Borussia Dortmund vs Augsburg",
+          "kick_utc": 1797085800,
+          "time": "12/12 09:30 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena Sport 2 Srbija HD",
+                "beIN Sports Australia 3 HD",
+                "beIN Sports France 6 HD max",
+                "beIN Sports France 6 HD max",
+                "DAZN 3 Portugal HD",
+                "Digi Sport 3 Romania",
+                "Nova Sports 3 Cyprus HD",
+                "Nova Sports 3 Hellas HD",
+                "OneFootball",
+                "Prima Sport RO 3 HD",
+                "Prima Sport RO 3 HD",
+                "S Sport+ Streaming",
+                "Sky Sport Arena Italia HD",
+                "Sky Sport Bundesliga 1 HD",
+                "Sky Sport Bundesliga HD",
+                "Sky Sport Bundesliga UHD",
+                "Sky Sport Top Event HD",
+                "Tring Sport 3 HD",
+                "ViaPlay Danmark HD",
+                "ViaPlay Nederland HD",
+                "ViaPlay Norge HD",
+                "ViaPlay Suomi HD",
+                "ViaPlay Sverige HD",
+                "ViaPlay Ísland HD",
+                "WOW Deutsch"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Fulham vs Brentford",
+          "kick_utc": 1797084000,
+          "time": "12/12 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Not Televised"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Fulham - Brentford",
+          "kick_utc": 1797087600,
+          "time": "12/12 10:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Canal+ Live 2 France HD",
+                "DAZN Canada",
+                "ViaPlay Norge HD",
+                "V Sport Premier League 1 HD",
+                "Peacock",
+                "ViaPlay Suomi HD",
+                "beIN Connect Türkiye",
+                "Canal+ Foot HD",
+                "SuperSport OTT 6",
+                "Nova Sports 4 Hellas HD",
+                "ViaPlay Danmark HD",
+                "VOYO Pro TV Romania",
+                "Coupang Play OTT",
+                "beIN Connect MENA",
+                "DAZN España",
+                "ViaPlay Nederland HD",
+                "Premier League+",
+                "beIN Sports Türkiye Max 1 HD",
+                "beIN Sports MENA 4 HD",
+                "Sport 24 Extra HD",
+                "DAZN Portugal",
+                "Sky Sport MIX Deutsch HD",
+                "V Sport Football HD",
+                "Canal+ Extra 3 Polska HD",
+                "Monomax Streaming",
+                "NBCS Network",
+                "Canal+ Sport 6 Czech HD",
+                "Arena Sport 3 Hrvatska HD",
+                "Arena Premium 3 Srbija HD",
+                "ViaPlay Sverige HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 3",
+                "Now Sports Premier League 2"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Ipswich Town vs Newcastle United",
+          "kick_utc": 1797084000,
+          "time": "12/12 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Not Televised"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Ipswich Town - Newcastle United",
+          "kick_utc": 1797087600,
+          "time": "12/12 10:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena Sport 6 Hrvatska HD",
+                "DAZN Canada",
+                "ViaPlay Norge HD",
+                "Peacock",
+                "Canal+ Live 3 France HD",
+                "ViaPlay Suomi HD",
+                "beIN Connect Türkiye",
+                "VOYO Pro TV Romania",
+                "ViaPlay Danmark HD",
+                "Canal+ Sport 5 Czech HD",
+                "Coupang Play OTT",
+                "beIN Connect MENA",
+                "beIN Sports MENA 5 HD",
+                "DAZN España",
+                "ViaPlay Nederland HD",
+                "Premier League+",
+                "Canal+ Extra 2 Polska HD",
+                "V Sport 1 Sverige HD",
+                "DAZN Portugal",
+                "Monomax Streaming",
+                "V Sport Premier League 2 HD",
+                "Arena Sport 1 Srbija HD",
+                "beIN Sports Türkiye Max 2 HD",
+                "ViaPlay TV Nederland HD",
+                "Nova Sports Start Hellas HD",
+                "Sky Sport Max Italia HD",
+                "ViaPlay Sverige HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 2",
+                "Now Sports Premier League 3"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Liverpool FC - Leeds United",
+          "kick_utc": 1797087600,
+          "time": "12/12 10:00 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Sling TV",
+                "Telemundo",
+                "USA Network",
+                "DAZN Canada"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Liverpool vs Leeds United",
+          "kick_utc": 1797084000,
+          "time": "12/12 09:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Not Televised"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Liverpool vs Leeds United",
+          "kick_utc": 1797087600,
+          "time": "12/12 10:00 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Sky Sport Premier League DE HD",
+                "Premier Sports 1 Ireland HD",
+                "DAZN Canada",
+                "TV3 MAX Dansk HD",
+                "ViaPlay Norge HD",
+                "Canal+ Cesko HD",
+                "ViaPlay Suomi HD",
+                "V Sport Premier League HD",
+                "beIN Connect Türkiye",
+                "DAZN 1 Portugal HD",
+                "VOYO Pro TV Romania",
+                "ViaPlay Danmark HD",
+                "V Sport Premium HD",
+                "Arena Premium 1 Srbija HD",
+                "Coupang Play OTT",
+                "beIN Connect MENA",
+                "beIN Sports MENA 1 HD",
+                "DAZN España",
+                "ViaPlay Nederland HD",
+                "Canal+ Extra 1 Polska HD",
+                "Premier League+",
+                "SuperSport OTT 4",
+                "beIN Sports MENA English 1 HD",
+                "ViaPlay 2 Urheilu HD",
+                "DAZN Portugal",
+                "Canal+ Sport Cesko HD",
+                "SuperSport Premier League HD",
+                "Nova Sports Premier League HD",
+                "Monomax Streaming",
+                "beIN Sports Türkiye 3 HD",
+                "Sky Sport Uno Italia HD",
+                "ViaPlay Sverige HD",
+                "Arena Sport 1 Hrvatska HD",
+                "Canal+ Live 1 France HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1",
+                "Now Sports Premier League 1",
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Ligue 1",
+          "match": "PSG - Paris FC",
+          "kick_utc": 1797092100,
+          "time": "12/12 11:15 PM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "beIN USA"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Manchester City vs Chelsea",
+          "kick_utc": 1797096600,
+          "time": "13/12 12:30 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Premier League",
+                "Sky Sports Main Event",
+                "Sky Sports Ultra HDR"
+              ]
+            },
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Sky Sport Premier League DE HD",
+                "NBC",
+                "Telemundo",
+                "DAZN Canada",
+                "ViaPlay Norge HD",
+                "Peacock",
+                "V Sport Premier League HD",
+                "ViaPlay Suomi HD",
+                "Canal+ Foot HD",
+                "beIN Connect Türkiye",
+                "DAZN 1 Portugal HD",
+                "VOYO Pro TV Romania",
+                "ViaPlay Danmark HD",
+                "V Sport Premium HD",
+                "Arena Premium 1 Srbija HD",
+                "Astro Sports UHD",
+                "NBC Sports 4K",
+                "Coupang Play OTT",
+                "beIN Connect MENA",
+                "beIN Sports MENA 1 HD",
+                "DAZN España",
+                "ViaPlay Nederland HD",
+                "Canal+ Extra 1 Polska HD",
+                "TV3+ Dansk HD",
+                "Premier League+",
+                "Show more",
+                "beIN Sports MENA English 1 HD",
+                "ViaPlay 2 Urheilu HD",
+                "DAZN Portugal",
+                "Canal+ Sport Cesko HD",
+                "Sky Sports Premier League HD",
+                "SuperSport Premier League HD",
+                "V Sport Ultra 4K UHD",
+                "Nova Sports Premier League HD",
+                "Monomax Streaming",
+                "Sky Sports Main Event HD",
+                "Sling TV",
+                "beIN Sports Türkiye 3 HD",
+                "beIN MENA 4K UHD",
+                "Sky UK Ultra HD 1",
+                "Sky Sport Uno Italia HD",
+                "NOW Sports HK 1 4K",
+                "ViaPlay Sverige HD",
+                "Sky Go UK",
+                "Arena Sport 1 Hrvatska HD",
+                "Canal+ Live 1 France HD",
+                "Sky Sports Main Event UHD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1",
+                "Now Sports Premier League TV",
+                "Now Sports Premier League 2",
+                "Now Sports 4K 1",
+                "Now Sports Premier League 1"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "La Liga",
+          "match": "Málaga - FC Barcelona",
+          "kick_utc": 1797096600,
+          "time": "13/12 12:30 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Deutsch",
+                "TSN4",
+                "Disney+ Danmark",
+                "ViaPlay Norge HD",
+                "LaLiga TV Bar HD",
+                "DAZN 2 Portugal HD",
+                "beIN Sports MENA English 2 HD",
+                "ESPN Deportes",
+                "DAZN Japan",
+                "Digi Sport 2 Romania HD",
+                "DAZN Italia",
+                "M+ LaLiga HD",
+                "MATCH! Futbol 2 HD",
+                "Prima Sport RO 2 HD",
+                "Ziggo Sport 1 HD",
+                "ART Motion Sport 3 HD",
+                "beIN Sports MENA 4 HD",
+                "TSN+",
+                "ESPN Unlimited",
+                "DAZN Portugal",
+                "M+ LaLiga HDR",
+                "DAZN Belgium",
+                "Fast Sports",
+                "ESPN Select",
+                "ESPN+ USA",
+                "Canal+ Sport 6 Polska HD",
+                "LaLiga TV UK",
+                "Disney+ Sverige",
+                "MATCH! Russia HD",
+                "S Sport+ Streaming",
+                "Disney+ Suomi",
+                "DAZN France",
+                "TV2 Play Norge",
+                "Arena Premium 2 Srbija HD"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "La Liga",
+          "match": "Malaga vs Barcelona",
+          "kick_utc": 1797093000,
+          "time": "12/12 11:30 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "LaLigaTV"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
           "league": "Tennis",
           "match": "Next Generation ATP Finals",
-          "kick_utc": 1796990400,
-          "time": "11/12 07:00 PM",
+          "kick_utc": 1797094800,
+          "time": "13/12 12:00 AM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
@@ -22,14 +466,14 @@
         {
           "league": "Tennis",
           "match": "Next Generation ATP Finals",
-          "kick_utc": 1796994000,
-          "time": "11/12 08:00 PM",
+          "kick_utc": 1797098400,
+          "time": "13/12 01:00 AM",
           "tv_channels": [
             {
               "country": "LiveSportsOnTV",
               "channels": [
                 "TSN+",
-                "TSN2"
+                "TSN3"
               ]
             }
           ],
@@ -37,40 +481,9 @@
         },
         {
           "league": "Tennis",
-          "match": "Next Generation ATP Finals",
-          "kick_utc": 1797010200,
-          "time": "12/12 12:30 AM",
-          "tv_channels": [
-            {
-              "country": "Wheresthematch",
-              "channels": [
-                "Sky Sports Tennis"
-              ]
-            }
-          ],
-          "source": "wheresthematch"
-        },
-        {
-          "league": "Tennis",
-          "match": "Next Generation ATP Finals",
-          "kick_utc": 1797013800,
-          "time": "12/12 01:30 AM",
-          "tv_channels": [
-            {
-              "country": "LiveSportsOnTV",
-              "channels": [
-                "TSN+",
-                "TSN2"
-              ]
-            }
-          ],
-          "source": "livesportsontv"
-        },
-        {
-          "league": "Tennis",
-          "match": "DP World Tour - Golfe - Afrasia Bank Mauritius Open - Dia 2",
-          "kick_utc": 1796977800,
-          "time": "11/12 03:30 PM",
+          "match": "DP World Tour - Golfe - Afrasia Bank Mauritius Open - Dia 3",
+          "kick_utc": 1797064200,
+          "time": "12/12 03:30 PM",
           "tv_channels": [
             {
               "country": "Hubsport",
@@ -83,14 +496,14 @@
         },
         {
           "league": "Tennis",
-          "match": "Next Gen Atp Finals",
-          "kick_utc": 1796994000,
-          "time": "11/12 08:00 PM",
+          "match": "Ultimate Tennis Showdown",
+          "kick_utc": 1797084000,
+          "time": "12/12 09:00 PM",
           "tv_channels": [
             {
               "country": "Hubsport",
               "channels": [
-                "Sport Tv 6 Hd Portugal"
+                "Tva Sports 2 Hd"
               ]
             }
           ],
@@ -98,14 +511,29 @@
         },
         {
           "league": "Tennis",
-          "match": "Next Gen Atp Finals",
-          "kick_utc": 1797001200,
-          "time": "11/12 10:00 PM",
+          "match": "Next Gen Atp Finals - Next Gen Atp Finals 2026 - Meia-Final",
+          "kick_utc": 1797098400,
+          "time": "13/12 01:00 AM",
           "tv_channels": [
             {
               "country": "Hubsport",
               "channels": [
-                "Sport Tv 6 Hd Portugal"
+                "Sport Tv5 Hd Portugal"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Tennis",
+          "match": "Next Gen Atp Finals - Next Gen Atp Finals 2026 - Meia-Final",
+          "kick_utc": 1797103800,
+          "time": "13/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Sport Tv5 Hd Portugal"
               ]
             }
           ],
@@ -114,14 +542,14 @@
         {
           "league": "Tennis",
           "match": "2026 Next Gen ATP Finals",
-          "kick_utc": 1796994000,
-          "time": "11/12 08:00 PM",
+          "kick_utc": 1797098400,
+          "time": "13/12 01:00 AM",
           "tv_channels": [
             {
               "country": "Hubsport",
               "channels": [
-                "TSN 2",
-                "TSN 2 Hd"
+                "TSN 3",
+                "TSN 3 Hd"
               ]
             }
           ],
@@ -129,57 +557,9 @@
         },
         {
           "league": "Tennis",
-          "match": "2026 Next Gen ATP Finals",
-          "kick_utc": 1797013800,
-          "time": "12/12 01:30 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "TSN 2",
-                "TSN 2 Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "Next Gen ATP Finals E5",
-          "kick_utc": 1796994000,
-          "time": "11/12 08:00 PM",
-          "tv_channels": [
-            {
-              "country": "NowTV",
-              "channels": [
-                "Now Sports 6"
-              ]
-            }
-          ],
-          "source": "nowtv"
-        },
-        {
-          "league": "Tennis",
-          "match": "Next Gen ATP Finals 2026 in Reggio Calabria",
-          "kick_utc": 1796994000,
-          "time": "11/12 08:00 PM",
-          "tv_channels": [
-            {
-              "country": "NowTV",
-              "channels": [
-                "Ziggo Sport 1",
-                "Ziggo Sport 4",
-                "Ziggo Sport Kanaal 14"
-              ]
-            }
-          ],
-          "source": "nowtv"
-        },
-        {
-          "league": "Tennis",
-          "match": "Next Gen ATP Finals 2026 in Reggio Calabria",
-          "kick_utc": 1797013800,
-          "time": "12/12 01:30 AM",
+          "match": "Kwartfinales",
+          "kick_utc": 1797080400,
+          "time": "12/12 08:00 PM",
           "tv_channels": [
             {
               "country": "NowTV",
@@ -192,14 +572,61 @@
         },
         {
           "league": "Tennis",
-          "match": "Next Gen ATP Finals E6",
-          "kick_utc": 1797013800,
-          "time": "12/12 01:30 AM",
+          "match": "Kwartfinales",
+          "kick_utc": 1797087600,
+          "time": "12/12 10:00 PM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Ziggo Sport 4"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "Tennis",
+          "match": "Next Gen ATP Finals -SF (1-2)",
+          "kick_utc": 1797098400,
+          "time": "13/12 01:00 AM",
           "tv_channels": [
             {
               "country": "NowTV",
               "channels": [
                 "Now Sports 6"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "Tennis",
+          "match": "Next Gen ATP Finals 2026 in Reggio Calabria",
+          "kick_utc": 1797098400,
+          "time": "13/12 01:00 AM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Ziggo Sport 4",
+                "Ziggo Sport 5"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "Tennis",
+          "match": "Next Gen ATP Finals 2026 in Reggio Calabria",
+          "kick_utc": 1797105900,
+          "time": "13/12 03:05 AM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Ziggo Sport 4",
+                "Ziggo Sport 5"
               ]
             }
           ],
