@@ -1,56 +1,85 @@
 {
-  "updated": "2026-12-15 16:44 VN",
+  "updated": "2026-12-16 12:11 VN",
   "days": {
-    "20261215": {
-      "date": "Tuesday, 15/12",
+    "20261216": {
+      "date": "Wednesday, 16/12",
       "games": [
         {
           "league": "League Cup",
-          "match": "Manchester City - Bradford City",
-          "kick_utc": 1797364800,
-          "time": "16/12 03:00 AM",
+          "match": "Liverpool FC - AFC Bournemouth",
+          "kick_utc": 1797451200,
+          "time": "17/12 03:00 AM",
           "tv_channels": [
             {
               "country": "LiveSportsOnTV",
               "channels": [
-                "DAZN Canada",
-                "Paramount+"
-              ]
-            },
-            {
-              "country": "Daddylive",
-              "channels": [
-                "Arena 4 Premium Serbia",
-                "Sport TV1 Portugal",
-                "ESPN Argentina",
-                "ESPN2 Mexico",
-                "Nova Sport 1 CZ",
-                "Arena Sport 2 Croatia",
-                "ESPN4 Brazil",
-                "Sky Sports Main Event",
-                "Sport 2 Israel",
-                "Sky Sports Football UK",
-                "beIN Sports English",
-                "SuperSport Premier League",
-                "Sky Sport Premier League DE",
-                "SuperSport Grandstand",
-                "beIN Sports HD 1",
-                "beIN Sports 2 France",
-                "Digi Sport 2 Romania",
-                "Cytavision Sports 3 Cyprus",
-                "Diema Sport 2 Bulgaria",
-                "TV3 Max Denmark",
-                "V Sport Premium"
+                "Paramount+",
+                "DAZN Canada"
               ]
             }
           ],
           "source": "livesportsontv"
         },
         {
+          "league": "Premier League",
+          "match": "Carabao Cup 26/27",
+          "kick_utc": 1797450720,
+          "time": "17/12 02:52 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Channel 5 HD"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
           "league": "Tennis",
           "match": "Grand Slam of Curling",
-          "kick_utc": 1797352200,
-          "time": "15/12 11:30 PM",
+          "kick_utc": 1797438600,
+          "time": "16/12 11:30 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Sportsnet (Pacific)",
+                "Sportsnet (Pacific) Hd",
+                "Sportsnet 4K",
+                "Sportsnet Mst",
+                "Sportsnet Ontario Hd",
+                "Sportsnet West Hd"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Tennis",
+          "match": "Grand Slam of Curling",
+          "kick_utc": 1797453000,
+          "time": "17/12 03:30 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Sportsnet (Pacific)",
+                "Sportsnet (Pacific) Hd",
+                "Sportsnet 4K",
+                "Sportsnet Mst",
+                "Sportsnet Ontario Hd",
+                "Sportsnet West Hd"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Tennis",
+          "match": "Grand Slam of Curling",
+          "kick_utc": 1797467400,
+          "time": "17/12 07:30 AM",
           "tv_channels": [
             {
               "country": "Hubsport",
@@ -63,58 +92,6 @@
                 "Sportsnet Mst",
                 "Sportsnet Ontario Hd",
                 "Sportsnet West Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "Grand Slam of Curling",
-          "kick_utc": 1797366600,
-          "time": "16/12 03:30 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Sportsnet (Pacific)",
-                "Sportsnet (Pacific) Hd",
-                "Sportsnet 4K",
-                "Sportsnet Mst",
-                "Sportsnet Ontario Hd",
-                "Sportsnet West Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "Grand Slam of Curling",
-          "kick_utc": 1797381000,
-          "time": "16/12 07:30 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "Sportsnet One",
-                "Sportsnet One Hd"
-              ]
-            }
-          ],
-          "source": "hubsport"
-        },
-        {
-          "league": "Tennis",
-          "match": "World TeamTennis",
-          "kick_utc": 1797379200,
-          "time": "16/12 07:00 AM",
-          "tv_channels": [
-            {
-              "country": "Hubsport",
-              "channels": [
-                "TSN 2",
-                "TSN 2 Hd"
               ]
             }
           ],
