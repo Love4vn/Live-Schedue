@@ -1,35 +1,5 @@
 [
   {
-    "Date": "2026-12-16",
-    "Time": "00:55",
-    "League": "Football",
-    "Matchup": "Zamora vs Real Betis",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-16",
-    "Time": "02:55",
-    "League": "Football",
-    "Matchup": "Real Zaragoza vs FC Barcelona",
-    "Services": [
-      "Ziggo Sport 1",
-      "Ziggo Sport 3",
-      "Ziggo Sport Kanaal 14"
-    ]
-  },
-  {
-    "Date": "2026-12-16",
-    "Time": "02:55",
-    "League": "Football",
-    "Matchup": "Bologna vs Palermo",
-    "Services": [
-      "Ziggo Sport 2"
-    ]
-  },
-  {
     "Date": "2026-12-17",
     "Time": "00:55",
     "League": "Football",
@@ -138,6 +108,7 @@
     "League": "PREMIER LEAGUE",
     "Matchup": "BRENTFORD vs NEWCASTLE UNITED",
     "Services": [
+      "Hub Premier 1",
       "Now Sports Premier League 1",
       "Now Sports Premier League TV"
     ]
@@ -163,30 +134,33 @@
   },
   {
     "Date": "2026-12-19",
-    "Time": "21:50",
-    "League": "Premier League 26/27",
-    "Matchup": "Bournemouth vs Coventry City",
+    "Time": "22:00",
+    "League": "PREMIER LEAGUE",
+    "Matchup": "MANCHESTER CITY vs HULL CITY",
     "Services": [
-      "Now Sports Premier League 2"
-    ]
-  },
-  {
-    "Date": "2026-12-19",
-    "Time": "21:50",
-    "League": "Premier League 26/27",
-    "Matchup": "Leeds United vs Fulham",
-    "Services": [
-      "Now Sports Premier League 3"
+      "Hub Premier 1",
+      "Now Sports Premier League 1",
+      "Now Sports Premier League TV"
     ]
   },
   {
     "Date": "2026-12-19",
     "Time": "22:00",
-    "League": "PREMIER LEAGUE",
-    "Matchup": "MANCHESTER CITY vs HULL CITY",
+    "League": "Premier League",
+    "Matchup": "Bournemouth vs Coventry City",
     "Services": [
-      "Now Sports Premier League 1",
-      "Now Sports Premier League TV"
+      "Hub Premier 2",
+      "Now Sports Premier League 2"
+    ]
+  },
+  {
+    "Date": "2026-12-19",
+    "Time": "22:00",
+    "League": "Premier League",
+    "Matchup": "Leeds United vs Fulham",
+    "Services": [
+      "Hub Premier 3",
+      "Now Sports Premier League 3"
     ]
   },
   {
@@ -223,6 +197,7 @@
     "League": "PREMIER LEAGUE",
     "Matchup": "LIVERPOOL vs TOTTENHAM HOTSPUR",
     "Services": [
+      "Hub Premier 1",
       "Now Sports 4K 1",
       "Now Sports Premier League 1",
       "Now Sports Premier League TV"
@@ -287,24 +262,6 @@
   },
   {
     "Date": "2026-12-20",
-    "Time": "20:50",
-    "League": "Premier League 26/27",
-    "Matchup": "Sunderland vs Crystal Palace",
-    "Services": [
-      "Now Sports Premier League 2"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
-    "Time": "20:50",
-    "League": "Premier League 26/27",
-    "Matchup": "Nottingham Forest vs Everton",
-    "Services": [
-      "Now Sports Premier League 3"
-    ]
-  },
-  {
-    "Date": "2026-12-20",
     "Time": "20:55",
     "League": "Football",
     "Matchup": "Torino vs Cagliari",
@@ -324,6 +281,35 @@
   },
   {
     "Date": "2026-12-20",
+    "Time": "21:00",
+    "League": "Premier League",
+    "Matchup": "Sunderland vs Crystal Palace",
+    "Services": [
+      "Hub Premier 3",
+      "Now Sports Premier League 2"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Time": "21:00",
+    "League": "Premier League",
+    "Matchup": "Nottingham Forest vs Everton",
+    "Services": [
+      "Hub Premier 2",
+      "Now Sports Premier League 3"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
+    "Time": "21:00",
+    "League": "Premier League",
+    "Matchup": "Brighton and Hove Albion vs Ipswich Town",
+    "Services": [
+      "Hub Premier 1"
+    ]
+  },
+  {
+    "Date": "2026-12-20",
     "Time": "22:10",
     "League": "Football",
     "Matchup": "Celta de Vigo vs Atlético Madrid",
@@ -338,6 +324,7 @@
     "League": "PREMIER LEAGUE",
     "Matchup": "ARSENAL vs MANCHESTER UNITED",
     "Services": [
+      "Hub Premier 1",
       "Now Sports 4K 1",
       "Now Sports Premier League 1",
       "Now Sports Premier League 2",
@@ -402,6 +389,18 @@
   },
   {
     "Date": "2026-12-22",
+    "Time": "03:00",
+    "League": "PREMIER LEAGUE",
+    "Matchup": "CHELSEA vs ASTON VILLA",
+    "Services": [
+      "Hub Premier 1",
+      "Now Sports 4K 1",
+      "Now Sports Premier League 1",
+      "Now Sports Premier League TV"
+    ]
+  },
+  {
+    "Date": "2026-12-22",
     "Time": "03:40",
     "League": "Football",
     "Matchup": "FC Famalicão vs FC Porto",
@@ -415,6 +414,16 @@
     "Time": "03:45",
     "League": "Football",
     "Matchup": "Athletic Club vs Real Betis",
+    "Services": [
+      "Ziggo Sport 1",
+      "Ziggo Sport Kanaal 14"
+    ]
+  },
+  {
+    "Date": "2026-12-23",
+    "Time": "03:00",
+    "League": "Italiaanse Super Coppa",
+    "Matchup": "Internazionale vs Lazio",
     "Services": [
       "Ziggo Sport 1",
       "Ziggo Sport Kanaal 14"
