@@ -1,9 +1,40 @@
 {
-  "updated": "2026-12-25 00:55 VN",
+  "updated": "2026-12-25 16:44 VN",
   "days": {
     "20261225": {
       "date": "Friday, 25/12",
-      "games": []
+      "games": [
+        {
+          "league": "Ligue 1",
+          "match": "USM Alger 🇿 vs MC Alger 🇿",
+          "kick_utc": 1798218000,
+          "time": "26/12 12:00 AM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "TV 6 Algeria"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        },
+        {
+          "league": "Tennis",
+          "match": "Men's Final",
+          "kick_utc": 1798192800,
+          "time": "25/12 05:00 PM",
+          "tv_channels": [
+            {
+              "country": "Daddylive",
+              "channels": [
+                "5 PLUS Israel"
+              ]
+            }
+          ],
+          "source": "daddylive"
+        }
+      ]
     }
   }
 }
