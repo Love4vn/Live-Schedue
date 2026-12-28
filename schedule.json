@@ -1,23 +1,372 @@
 {
-  "updated": "2026-12-28 04:34 VN",
+  "updated": "2026-12-29 04:40 VN",
   "days": {
-    "20261228": {
-      "date": "Monday, 28/12",
+    "20261229": {
+      "date": "Tuesday, 29/12",
       "games": [
         {
-          "league": "Tennis",
-          "match": "Six Kings Slam Tennis",
-          "kick_utc": 1798468200,
-          "time": "28/12 09:30 PM",
+          "league": "Premier League",
+          "match": "Hull City vs Leeds United",
+          "kick_utc": 1798569000,
+          "time": "30/12 01:30 AM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
               "channels": [
-                "Netflix"
+                "Sky Sports Ultra HDR",
+                "Sky Sports+"
               ]
             }
           ],
           "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Hull City vs Leeds United",
+          "kick_utc": 1798572600,
+          "time": "30/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 3 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Sky UK Ultra HD 1",
+                "ViaPlay Danmark HD",
+                "Arena Premium 1 BiH HD",
+                "Cytavision Sports PPV 5 HD",
+                "NBC Sports Network",
+                "Sky Sport 251 Italia HD",
+                "ViaPlay Sverige HD",
+                "Arena Cloud TV",
+                "Canal+ Live 3 France HD",
+                "Nova Sports News HD",
+                "Arena Premium 1 Slovenija",
+                "DAZN 3 Espana HD",
+                "Spíler 2 TV Hungary HD",
+                "ViaPlay Suomi HD",
+                "Canal+ Extra 4 Polska HD",
+                "DAZN España",
+                "V Sport 1 Sverige HD",
+                "Monomax Streaming",
+                "Arena Sport 2 Hrvatska HD",
+                "NBCSN Extra",
+                "Cytavision Sports 5 HD",
+                "SuperSport MáXimo 360",
+                "Arena Sport 1 Srbija HD",
+                "beIN Sports MENA 3 HD",
+                "Hub Premier 2 HD",
+                "Sky Sport 3 NZ HD",
+                "SuperSport Kickoff HD",
+                "SuperSport 4 Albania HD",
+                "beIN Connect Türkiye",
+                "Coupang Play OTT",
+                "Sky Sports+",
+                "DAZN 3 Portugal HD",
+                "Sky Go UK",
+                "Peacock",
+                "Diema Sport HD",
+                "ViaPlay Norge HD",
+                "Sky Sports+ TV HD",
+                "V Sport Premier League 2 HD",
+                "ViaPlay TV Nederland HD",
+                "ViaPlay Nederland HD",
+                "VOYO Pro TV Romania",
+                "Peacock Premium USA",
+                "Premier League+",
+                "DAZN Canada",
+                "DAZN Portugal",
+                "NOW Premier League HK 3",
+                "Go3 Extra Sport Baltics",
+                "beIN Sports Türkiye 2 HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 2",
+                "Now Sports Premier League 3"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur - Brighton & Hove Albion",
+          "kick_utc": 1798572600,
+          "time": "30/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "DAZN Canada",
+                "NBCSN Extra",
+                "Peacock"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League 2",
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur vs Brighton H.A.",
+          "kick_utc": 1798572600,
+          "time": "30/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Arena Cloud TV",
+                "Arena Premium 5 BiH HD",
+                "Arena Premium 5 Srbija HD",
+                "Arena Sport 2 Slovenija HD",
+                "Arena Sport 3 Hrvatska HD",
+                "beIN Connect Türkiye",
+                "beIN Sports MENA 2 HD",
+                "beIN Sports MENA 2 HD",
+                "beIN Sports Türkiye 4 HD",
+                "beIN Sports Türkiye 4 HD",
+                "Canal+ Extra 3 Polska HD",
+                "Canal+ Live 2 France HD",
+                "Canal+ Sport 360 HD",
+                "Canal+ Sport 4 Czech HD",
+                "Coupang Play OTT",
+                "Cytavision Sports 4 HD",
+                "Cytavision Sports PPV 4 HD",
+                "DAZN 2 Bar Espana",
+                "DAZN 2 Espana HD",
+                "DAZN 2 Espana HD",
+                "DAZN 2 Portugal HD",
+                "DAZN Canada",
+                "DAZN España",
+                "DAZN Portugal",
+                "Diema Sport 2 HD",
+                "Diema Sport 2 HD",
+                "Diema Sport 2 HD",
+                "Go3 Extra Sport Baltics",
+                "Hub Premier 1 HD",
+                "Hub Premier 4 HD",
+                "Match 4 Hungary HD",
+                "Match 4 Hungary HD",
+                "Monomax Streaming",
+                "NBC Sports Network",
+                "Nova Sports 6 Hellas HD",
+                "NOW Premier League HK 2",
+                "Peacock Premium USA",
+                "Play Sports 2 Belgium",
+                "Premier League+",
+                "Setanta Sports 2 Eurasia HD",
+                "Setanta Sports 2 Eurasia HD",
+                "Setanta Sports 2 Eurasia HD",
+                "Setanta Sports Premium HD",
+                "Sky Go UK",
+                "Sky Sport 1 NZ HD",
+                "Sky Sport Calcio HD",
+                "Sky Sport MIX Deutsch HD",
+                "Sky Sports Main Event HD",
+                "Sky Sports Main Event HD",
+                "Sky Sports Main Event HD",
+                "Sky Sports Main Event HD",
+                "Sky Sports Main Event UHD",
+                "Sky UK Ultra HD 1",
+                "SuperSport 3 Albania HD",
+                "SuperSport Grandstand HD",
+                "SuperSport Grandstand HD",
+                "SuperSport MáXimo 2A HD",
+                "SuperSport OTT 4",
+                "SuperSport Premier League HD",
+                "SuperSport Premier League HD",
+                "SuperSport Swahili HD",
+                "TV3 MAX Dansk HD",
+                "TV3 MAX Dansk HD",
+                "V Sport Premier League 1 HD",
+                "V Sport Premium HD",
+                "ViaPlay 1 Urheilu HD",
+                "ViaPlay Danmark HD",
+                "ViaPlay Nederland HD",
+                "ViaPlay Norge HD",
+                "ViaPlay Suomi HD",
+                "ViaPlay Sverige HD",
+                "ViaPlay TV Nederland HD",
+                "VOYO Pro TV Romania"
+              ]
+            }
+          ],
+          "source": "livesportsontv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Everton vs Manchester City",
+          "kick_utc": 1798571700,
+          "time": "30/12 02:15 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Ultra HDR",
+                "Sky Sports+",
+                "Sky Sports Premier League"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Everton vs Manchester City",
+          "kick_utc": 1798575300,
+          "time": "30/12 03:15 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "SuperSport Football Plus HD",
+                "Diema Sport 3 HD",
+                "Sky UK Ultra HD 1",
+                "ViaPlay Danmark HD",
+                "Canal+ Foot HD",
+                "SuperSport 2 Albania HD",
+                "Arena Premium 3 Srbija HD",
+                "Cytavision Sports 4K 1 UHD",
+                "ViaPlay Sverige HD",
+                "beIN MENA 4K UHD",
+                "Arena Cloud TV",
+                "Canal+ Extra 1 Polska HD",
+                "Sky Sport Uno Italia HD",
+                "beIN Sports Türkiye 3 HD",
+                "Sling TV",
+                "TeleXitos",
+                "ViaPlay Suomi HD",
+                "DAZN 1 Portugal HD",
+                "DAZN España",
+                "IRIB TV3 HD",
+                "NOW Premier League HK 1",
+                "Monomax Streaming",
+                "USA Network",
+                "Sky Sport 1 Austria HD",
+                "Hub Premier 3 HD",
+                "Sky Sport Premier League DE HD",
+                "Sky Sports Premier League HD",
+                "NOW Sports HK 1 4K",
+                "V Sport Ultra 4K UHD",
+                "beIN Connect Türkiye",
+                "Coupang Play OTT",
+                "ViaPlay 2 Urheilu HD",
+                "Canal+ Sport Cesko HD",
+                "Sky Sport 4 NZ HD",
+                "Arena Premium 2 BiH HD",
+                "Arena Sport 1 Hrvatska HD",
+                "Astro Sports UHD",
+                "Setanta Sports 1 Eurasia HD",
+                "NBC Universo USA",
+                "Sky Go UK",
+                "Sky Sport Top Event HD",
+                "Spíler 1 TV Hungary HD",
+                "SuperSport OTT 6",
+                "USA Network HD",
+                "SuperSport MáXimo 1 HD",
+                "Arena Sport 1 Slovenija HD",
+                "V Sport Premier League HD",
+                "beIN Sports MENA English 1 HD",
+                "ViaPlay Norge HD",
+                "V Sport Football HD",
+                "Canal+ Cesko HD",
+                "NBC Universo",
+                "Cytavision Sports PPV 3 HD",
+                "DAZN 1 Espana HD",
+                "Sky Sport Italia 4K UHD",
+                "ViaPlay Nederland HD",
+                "ViaPlay TV Nederland HD",
+                "VOYO Pro TV Romania",
+                "Play Sports 1 Belgium",
+                "See Dansk HD",
+                "Canal+ Live 1 France HD",
+                "Hub Premier 1 HD",
+                "Cytavision Sports 3 HD",
+                "DAZN Canada",
+                "DAZN Portugal",
+                "DAZN 1 Bar Espana",
+                "Nova Sports Premier League HD",
+                "Premier League+",
+                "beIN Sports MENA 1 HD",
+                "Setanta Sports Ukraine HD",
+                "Go3 Extra Sport Baltics"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports 4K 1",
+                "Now Sports Premier League 1",
+                "Hub Premier 1 & 3"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Premier League",
+          "match": "EVERTON vs MANCHESTER CITY",
+          "kick_utc": 1798579800,
+          "time": "30/12 04:30 AM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League TV"
+              ]
+            }
+          ],
+          "source": "nowtv"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur vs Brighton",
+          "kick_utc": 1798569000,
+          "time": "30/12 01:30 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Main Event",
+                "Sky Sports Ultra HDR"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Tottenham Hotspur vs Brighton and Hove Albion",
+          "kick_utc": 1798572600,
+          "time": "30/12 02:30 AM",
+          "tv_channels": [
+            {
+              "country": "NowTV",
+              "channels": [
+                "Hub Premier 1"
+              ]
+            }
+          ],
+          "source": "nowtv"
         }
       ]
     }
