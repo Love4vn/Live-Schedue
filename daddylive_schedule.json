@@ -1,9 +1,28 @@
 {
-    "Sunday 27th Dec 2026 - Schedule Time UK GMT": {
-        "Soccer LaLiga FC Futures U13 ⚽": [],
+    "Monday 28th Dec 2026 - Schedule Time UK GMT": {
+        "National League N/S Soccer ⚽": [],
         "All Soccer Events ⚽": [],
-        "Tennis 🎾": [],
-        "Tennis 🎾 Exhibition - Women: The Six (South Korea)": [],
-        "Tennis 🎾 Exhibition - Men: Six Kings Slam (Saudi Arabia)": []
+        "Tennis 🎾 Exhibition - Men: Six Kings Slam (Saudi Arabia)": [
+            {
+                "time": "16:30",
+                "event": "🎾 Tennis Exhibition - Men: 🇪🇸 Carlos Alcaraz vs 🇮🇹 Lorenzo Musetti",
+                "channels": [
+                    {
+                        "channel_name": "Tennis HD Stream",
+                        "channel_id": "1100"
+                    }
+                ]
+            },
+            {
+                "time": "19:00",
+                "event": "🎾 Tennis Exhibition - Men: 🇷🇸 Novak Djokovic vs 🇩🇪 Alexander Zverev",
+                "channels": [
+                    {
+                        "channel_name": "Tennis HD Stream",
+                        "channel_id": "1101"
+                    }
+                ]
+            }
+        ]
     }
 }
