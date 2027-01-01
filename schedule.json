@@ -1,20 +1,139 @@
 {
-  "updated": "2027-01-01 01:57 VN",
+  "updated": "2027-01-01 16:43 VN",
   "days": {
     "20270101": {
       "date": "Friday, 01/01",
       "games": [
         {
-          "league": "Tennis",
-          "match": "United Cup",
-          "kick_utc": 1798763400,
-          "time": "01/01 07:30 AM",
+          "league": "Premier League",
+          "match": "Leeds United vs Everton",
+          "kick_utc": 1798830000,
+          "time": "02/01 02:00 AM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
               "channels": [
-                "Sky Sports Tennis",
+                "Sky Sports Premier League",
                 "Sky Sports Main Event",
+                "Sky Sports Ultra HDR"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Premier League",
+          "match": "Leeds United vs Everton",
+          "kick_utc": 1798833600,
+          "time": "02/01 03:00 AM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Dazn 1 Portugal"
+              ]
+            },
+            {
+              "country": "LiveSportsOnTV",
+              "channels": [
+                "Hub Premier 1 HD",
+                "Sky UK Ultra HD 1",
+                "NBC Universo",
+                "Arena M1 Premium MKD HD",
+                "Sky Go UK",
+                "Arena Cloud TV",
+                "Canal+ Extra 1 Polska HD",
+                "Sky Sport 1 Austria HD",
+                "Astro Premier League HD",
+                "DAZN 1 Portugal HD",
+                "Premier Sports 2 Mongolia HD",
+                "Sky Sport Premier League DE HD",
+                "Setanta Sports 1 Eurasia HD",
+                "Sky Sport Uno Italia HD",
+                "ViaPlay Nederland HD",
+                "ViaPlay Sverige HD",
+                "Sling TV",
+                "SuperSport MáXimo 1 HD",
+                "ViaPlay Danmark HD",
+                "Canal+ Cesko HD",
+                "Sky Sports Main Event UHD",
+                "beIN Sports MENA English 1 HD",
+                "Sky Sport 8 NZ HD",
+                "SuperSport Premier League HD",
+                "Persiana Sports 2 HD",
+                "Fast Sports TV Armenia",
+                "Cytavision Sports 3 HD",
+                "Sky Sport Top Event HD",
+                "beIN Connect Türkiye",
+                "Sky Sports Premier League HD",
+                "Nova Sports Premier League HD",
+                "SuperSport 2 Albania HD",
+                "SÝN Sport 1 Ísland HD",
+                "DAZN 1 Bar Espana",
+                "Diema Sport 2 HD",
+                "Go3 Extra Sport Baltics",
+                "TSN Malta 2 HD",
+                "Astro Grandstand HD",
+                "TV3 MAX Dansk HD",
+                "Sky Sport Calcio HD",
+                "V Sport Premium HD",
+                "Arena Sport 1 Slovenija HD",
+                "Canal+ Sport Cesko HD",
+                "DAZN Canada",
+                "NOW Premier League HK 1",
+                "SuperSport MáXimo 2A HD",
+                "Monomax Streaming",
+                "Arena Sport 1 Hrvatska HD",
+                "DAZN 1 Espana HD",
+                "USA Network HD",
+                "Idman TV HD",
+                "ViaPlay Suomi HD",
+                "V Sport Premier League HD",
+                "ViaPlay Norge HD",
+                "DAZN Portugal",
+                "Arena Premium 1 Srbija HD",
+                "Play Sports 1 Belgium",
+                "USA Network",
+                "beIN Sports Türkiye 3 HD",
+                "Setanta Sports 1 Georgia HD",
+                "TeleXitos",
+                "beIN Sports MENA 1 HD",
+                "Sky Sport Italia 4K UHD",
+                "Coupang Play OTT",
+                "Premier League+",
+                "Sky Sports Main Event HD",
+                "Arena Sport 1 BiH HD",
+                "Match 4 Hungary HD",
+                "ViaPlay 2 Urheilu HD",
+                "VOYO Pro TV Romania",
+                "KS TV | Futbol 1",
+                "Canal+ Foot HD",
+                "DAZN España",
+                "Canal+ Live 1 France HD"
+              ]
+            },
+            {
+              "country": "NowTV",
+              "channels": [
+                "Now Sports Premier League 1",
+                "Now Sports Premier League TV",
+                "Hub Premier 1"
+              ]
+            }
+          ],
+          "source": "hubsport"
+        },
+        {
+          "league": "Tennis",
+          "match": "United Cup",
+          "kick_utc": 1798840800,
+          "time": "02/01 05:00 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Main Event",
+                "Sky Sports Tennis",
                 "Sky Sports Ultra HDR",
                 "Sky Sports+"
               ]
@@ -25,8 +144,24 @@
         {
           "league": "Tennis",
           "match": "United Cup",
-          "kick_utc": 1798790400,
-          "time": "01/01 03:00 PM",
+          "kick_utc": 1798851600,
+          "time": "02/01 08:00 AM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Tennis",
+                "Sky Sports+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Tennis",
+          "match": "United Cup",
+          "kick_utc": 1798862400,
+          "time": "02/01 11:00 AM",
           "tv_channels": [
             {
               "country": "Wheresthematch",
@@ -39,6 +174,56 @@
             }
           ],
           "source": "wheresthematch"
+        },
+        {
+          "league": "Tennis",
+          "match": "United Cup",
+          "kick_utc": 1798867800,
+          "time": "02/01 12:30 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Main Event",
+                "Sky Sports Tennis",
+                "Sky Sports Ultra HDR",
+                "Sky Sports+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Tennis",
+          "match": "United Cup",
+          "kick_utc": 1798876800,
+          "time": "02/01 03:00 PM",
+          "tv_channels": [
+            {
+              "country": "Wheresthematch",
+              "channels": [
+                "Sky Sports Tennis",
+                "Sky Sports+"
+              ]
+            }
+          ],
+          "source": "wheresthematch"
+        },
+        {
+          "league": "Tennis",
+          "match": "Tenis: United Cup",
+          "kick_utc": 1798873200,
+          "time": "02/01 02:00 PM",
+          "tv_channels": [
+            {
+              "country": "Hubsport",
+              "channels": [
+                "Digi Sport 3 Hd Romania",
+                "Digi Sport 3 Romania"
+              ]
+            }
+          ],
+          "source": "hubsport"
         }
       ]
     }
